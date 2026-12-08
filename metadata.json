@@ -1,0 +1,8 @@
+{
+  "name": "Treasure Hunt",
+  "description": "Find Your Style. Find Your Treasure. Modern clothing store at Bepari Para, Tangail, Bangladesh with Cash on Delivery nationwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
